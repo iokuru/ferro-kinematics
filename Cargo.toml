@@ -1,0 +1,15 @@
+[package]
+name = "ferro-kinematics"
+version = "0.1.0"
+edition = "2024"
+
+[lib]
+name = "ferro_kin"
+crate-type = ["cdylib", "rlib"]
+
+[features]
+extension-module = ["pyo3/extension-module"]
+
+[dependencies]
+numpy = "0.30"
+pyo3 = "0.30"
