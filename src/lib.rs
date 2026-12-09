@@ -1,3 +1,5 @@
+pub mod math;
+
 use pyo3::prelude::*;
 
 #[pymodule]
